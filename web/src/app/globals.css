@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+:root {
+  --acacia: #0e3b2a;
+  --forest: #0f5132;
+  --forest-hover: #146c43;
+  --apricot: #f2a05e;
+  --apricot-hover: #ec914b;
+  --ivory: #f6f3ed;
+  --surface: #ffffff;
+  --subtle: #f3efe8;
+  --segmented-track: #ede8de;
+  --line: #e9e3d8;
+  --line-input: #e1dace;
+  --divider: #efeae1;
+  --ink: #141714;
+  --text-2: #3f3b35;
+  --text-3: #57534e;
+  --muted: #6f6a62;
+  --faint: #8a847b;
+  --tabbar: #101a14;
+  --mint-bg: #e4f1e9;
+  --mint-fg: #0f5132;
+  --released-bg: #e6eef6;
+  --released-fg: #2c5a82;
+  --cancelled-bg: #fbf0da;
+  --cancelled-fg: #8a5a0b;
+  --cancelled-bar: #d59a3a;
+  --danger: #a23b2a;
+  --danger-bg: #fbedea;
+  --danger-border: #ebcfc7;
+  --clay: #c4673a;
+  --on-dark-mint: #9fd3b5;
+  --on-dark-dot: #7fd1a2;
+  --font-display: var(--font-poppins), "Poppins", system-ui, sans-serif;
+  --font-body: "Bespoke Slab", Georgia, serif;
+  --font-mono-code: ui-monospace, Menlo, Monaco, "Cascadia Mono", monospace;
+  --target-size: 44px;
+}
+
+@theme inline {
+  --font-display: var(--font-poppins), "Poppins", system-ui, sans-serif;
+  --font-body: "Bespoke Slab", Georgia, serif;
+  --font-mono: ui-monospace, Menlo, Monaco, monospace;
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 48px;
+  }
+}
+
+html {
+  background-color: var(--ivory);
+  color: var(--ink);
+  scroll-padding-bottom: calc(7.5rem + env(safe-area-inset-bottom, 0px));
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (min-width: 640px) {
+  html,
+  body {
+    background-color: #ece7de;
+  }
+}
+
+body {
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  color: var(--ink);
+  overflow-wrap: break-word;
+  font-feature-settings: "tnum" 1;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-code {
+  font-family: var(--font-mono-code);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+@layer base {
+  :where(a, code) {
+    overflow-wrap: anywhere;
+  }
+
+  :where(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    font: inherit;
+    font-size: max(1rem, 1em);
+    min-block-size: var(--target-size);
+  }
+
+  :where(button, a, input, select, textarea):focus-visible {
+    outline: 2px solid var(--forest);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom input wrapper focus ring per handoff */
+.boma-field {
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+.boma-field:focus-within {
+  border-color: var(--forest) !important;
+  border-width: 1.5px;
+  box-shadow: 0 0 0 4px rgba(15, 81, 50, 0.08);
+}
+
+/* Hide horizontal scrollbar on chip strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Native <dialog> bottom sheet with 280ms slide-up */
+@keyframes bomaSheetUp {
+  from {
+    transform: translateY(28px);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto auto 0 auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: 430px;
+  width: 100%;
+  max-height: 92dvh;
+  animation: bomaSheetUp 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+dialog::backdrop {
+  background: rgba(10, 18, 14, 0.55);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.boma-primary-shadow {
+  box-shadow: 0 14px 30px -12px rgba(15, 81, 50, 0.6);
+}
+
+.boma-tabbar-shadow {
+  box-shadow: 0 18px 40px -12px rgba(8, 30, 20, 0.55);
+}
+
+.boma-segment-shadow {
+  box-shadow: 0 2px 6px rgba(20, 23, 20, 0.1);
+}
+
+.boma-recipient-ring {
+  box-shadow: 0 0 0 3px #f6f3ed, 0 0 0 5px #0f5132;
+}
+
+.boma-profile-ring {
+  box-shadow: 0 0 0 4px #f6f3ed, 0 0 0 5px #d9d1c3;
+}
+
+.boma-hero-glow {
+  background: radial-gradient(
+    circle,
+    rgba(242, 160, 94, 0.32),
+    rgba(242, 160, 94, 0) 70%
+  );
+}

@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+web/.next/
+web/out/
+web/next-env.d.ts
+*.tsbuildinfo
+
+# Rust / Soroban
+contracts/target/
+
+# Environment & Local Secrets
+.env
+.env.local
+.env.*.local
+web/.env.local
+web/data/local-state.json
+web/data/bomapay.db
+web/data/bomapay.db-*
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Local design handoff bundle (reference-only, not production source)
+BomaPay Mobile Redesign.zip
+design_handoff_bomapay_mobile/
+
+# Vercel project link
+.vercel

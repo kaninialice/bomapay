@@ -1,0 +1,7 @@
+.env*
+!.env.example
+data/*
+!data/seed-evidence.json
+node_modules
+.next
+tsconfig.tsbuildinfo

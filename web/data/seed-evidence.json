@@ -1,0 +1,190 @@
+{
+  "potMetadata": {
+    "1": {
+      "potId": 1,
+      "description": "Monthly apartment rent shared between Nairobi and Lagos siblings, settled to the landlord once the 300 USDC target is met.",
+      "recipientLabel": "Kilimani Property Steward",
+      "creatorLabel": "Alice Njuguna",
+      "createdTxHash": "024f2089bc89548acf58481b668795af6ba69f82a20d38180b31b9c276677b77",
+      "updatedAt": "2026-12-01T02:36:07.894Z"
+    },
+    "2": {
+      "potId": 2,
+      "description": "Hospital visit covered by insurance after pooling started — cancelled by creator so every contributor reclaimed 100% of their USDC.",
+      "recipientLabel": "Westlands Dental Clinic",
+      "creatorLabel": "Alice Njuguna",
+      "createdTxHash": "602b41d49389d62ebc099f6400f69694f6daca1399de843438a341ceb3cbd195",
+      "updatedAt": "2026-12-01T02:36:26.930Z"
+    },
+    "3": {
+      "potId": 3,
+      "description": "Active family goal for Term 1 tuition and books. Open for contributions from family members across Kenya, Nigeria, and the diaspora.",
+      "recipientLabel": "Kisumu Academy Bursar",
+      "creatorLabel": "Alice Njuguna",
+      "createdTxHash": "7911043f2cc01fa3b91706574c1998873d4aa11f577d95d25e12d3d38ad264bf",
+      "updatedAt": "2026-12-01T02:36:57.351Z"
+    }
+  },
+  "transactions": [
+    {
+      "hash": "fd1db97b8449b9498aa858c6e8692a92592b33e521a2ad1fa4a3e6ab1102a366",
+      "potId": 3,
+      "potTitle": "Term 1 School Fees — Kisumu",
+      "action": "contribute",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "1500000000",
+      "note": "First installment from Nairobi",
+      "status": "confirmed",
+      "ledger": 6013795,
+      "timestamp": "2026-12-01T02:37:01.858Z"
+    },
+    {
+      "hash": "7911043f2cc01fa3b91706574c1998873d4aa11f577d95d25e12d3d38ad264bf",
+      "potId": 3,
+      "potTitle": "Term 1 School Fees — Kisumu",
+      "action": "create_pot",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "4000000000",
+      "status": "confirmed",
+      "ledger": 6013794,
+      "timestamp": "2026-12-01T02:36:57.351Z"
+    },
+    {
+      "hash": "c7b695a937df1c22920a02add67908e1d02f7f104f2280e4e2d5189fbef7a9f1",
+      "potId": 2,
+      "potTitle": "Emergency Dental Clinic Visit",
+      "action": "refund",
+      "actor": "GBPYTVNJCET2L62Z66GICQPVYDDZT7ESWA2VVUAKTZZ5AWSN67APSD2K",
+      "amountStroops": "500000000",
+      "note": "Onyinye claimed 50 USDC refund",
+      "status": "confirmed",
+      "ledger": 6013793,
+      "timestamp": "2026-12-01T02:36:52.940Z"
+    },
+    {
+      "hash": "b7c06a34a39282023a10d39190479142a659534fb2f613629ae696702c9ef6b4",
+      "potId": 2,
+      "potTitle": "Emergency Dental Clinic Visit",
+      "action": "refund",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "750000000",
+      "note": "Alice claimed 75 USDC refund",
+      "status": "confirmed",
+      "ledger": 6013792,
+      "timestamp": "2026-12-01T02:36:46.904Z"
+    },
+    {
+      "hash": "a39edc17b61926f50519c03239f858261a8beaa511606bcde531541530dd1679",
+      "potId": 2,
+      "potTitle": "Emergency Dental Clinic Visit",
+      "action": "cancel",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "note": "Cancelled by creator; refunds unlocked",
+      "status": "confirmed",
+      "ledger": 6013791,
+      "timestamp": "2026-12-01T02:36:42.569Z"
+    },
+    {
+      "hash": "edfd1ea2b26cf838662add91d61e04f5fa36937a0872855e53e269e2e9f9eb42",
+      "potId": 2,
+      "potTitle": "Emergency Dental Clinic Visit",
+      "action": "contribute",
+      "actor": "GBPYTVNJCET2L62Z66GICQPVYDDZT7ESWA2VVUAKTZZ5AWSN67APSD2K",
+      "amountStroops": "500000000",
+      "note": "Clinic support from Onyinye",
+      "status": "confirmed",
+      "ledger": 6013790,
+      "timestamp": "2026-12-01T02:36:36.613Z"
+    },
+    {
+      "hash": "c52ac0879d2b42ccdc4511068aa5a847937da5bc72181489cf555c6e3c3d57f0",
+      "potId": 2,
+      "potTitle": "Emergency Dental Clinic Visit",
+      "action": "contribute",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "750000000",
+      "note": "Initial clinic deposit",
+      "status": "confirmed",
+      "ledger": 6013789,
+      "timestamp": "2026-12-01T02:36:33.079Z"
+    },
+    {
+      "hash": "602b41d49389d62ebc099f6400f69694f6daca1399de843438a341ceb3cbd195",
+      "potId": 2,
+      "potTitle": "Emergency Dental Clinic Visit",
+      "action": "create_pot",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "2000000000",
+      "status": "confirmed",
+      "ledger": 6013788,
+      "timestamp": "2026-12-01T02:36:26.930Z"
+    },
+    {
+      "hash": "a5f2f98b2dc7dfc0731dfb7f2c3b9cf3f75c7dc922d26450908fc6c872a74eeb",
+      "potId": 1,
+      "potTitle": "Nairobi Family Rent — December",
+      "action": "release",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "3000000000",
+      "note": "Released 300 USDC to Kilimani Property Steward",
+      "status": "confirmed",
+      "ledger": 6013787,
+      "timestamp": "2026-12-01T02:36:22.404Z"
+    },
+    {
+      "hash": "5c77fa05aed676e52cc29f958052ff9a345aa0752bace83ee391cd1c5e986cb4",
+      "potId": 1,
+      "potTitle": "Nairobi Family Rent — December",
+      "action": "contribute",
+      "actor": "GBPYTVNJCET2L62Z66GICQPVYDDZT7ESWA2VVUAKTZZ5AWSN67APSD2K",
+      "amountStroops": "1800000000",
+      "note": "From Lagos — completing rent target",
+      "status": "confirmed",
+      "ledger": 6013786,
+      "timestamp": "2026-12-01T02:36:16.390Z"
+    },
+    {
+      "hash": "f3b9cd330b658b8b8f334a11b06586fa48bfd50c656995124dfccb2fcd71858b",
+      "potId": 1,
+      "potTitle": "Nairobi Family Rent — December",
+      "action": "contribute",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "1200000000",
+      "note": "From Nairobi — December rent share",
+      "status": "confirmed",
+      "ledger": 6013785,
+      "timestamp": "2026-12-01T02:36:12.120Z"
+    },
+    {
+      "hash": "024f2089bc89548acf58481b668795af6ba69f82a20d38180b31b9c276677b77",
+      "potId": 1,
+      "potTitle": "Nairobi Family Rent — December",
+      "action": "create_pot",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "3000000000",
+      "status": "confirmed",
+      "ledger": 6013784,
+      "timestamp": "2026-12-01T02:36:07.894Z"
+    },
+    {
+      "hash": "812c0cb7e2e780170e3f04fc5146a56087dfdcb710b8c6d0a2eb00ef15aca1e8",
+      "action": "faucet",
+      "actor": "GBPYTVNJCET2L62Z66GICQPVYDDZT7ESWA2VVUAKTZZ5AWSN67APSD2K",
+      "amountStroops": "10000000000",
+      "note": "Onyinye claimed 1,000 Testnet USDC",
+      "status": "confirmed",
+      "ledger": 6013783,
+      "timestamp": "2026-12-01T02:36:01.841Z"
+    },
+    {
+      "hash": "ac6d8d44aac707c392480fe9c098945ad36fa2c9504ccc0608d3665e53439f2c",
+      "action": "faucet",
+      "actor": "GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3",
+      "amountStroops": "10000000000",
+      "note": "Alice claimed 1,000 Testnet USDC",
+      "status": "confirmed",
+      "ledger": 6013782,
+      "timestamp": "2026-12-01T02:35:57.541Z"
+    }
+  ]
+}

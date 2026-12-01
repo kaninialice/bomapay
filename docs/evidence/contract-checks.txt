@@ -1,0 +1,30 @@
+BomaPay contract checks, run 2026-12-01T10:24Z
+
+== cargo test ==
+test test::test_list_pots_and_validation ... ok
+test test::test_expired_unfunded_pot_auto_refunds ... ok
+test test::test_full_contribution_and_release_flow ... ok
+test test::test_cancel_and_refund_flow ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+test test::test_usdc_mint_faucet_and_transfer ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+== SHA-256: WASM built from this source ==
+18583d1440f1c48fb96312ddbc72764d066b934df7dbeccf3c3aea6eda50d5d9  bomapay_pot.wasm
+f7fc72edb3b12eeae9113d2c34acaecd0c6d3fbd5d2ac12b55836ed046f9698e  test_usdc.wasm
+
+== SHA-256: WASM fetched from Stellar Testnet ==
+18583d1440f1c48fb96312ddbc72764d066b934df7dbeccf3c3aea6eda50d5d9  pot.wasm
+f7fc72edb3b12eeae9113d2c34acaecd0c6d3fbd5d2ac12b55836ed046f9698e  usdc.wasm
+Toolchain: rustc 1.95.0 (59807616e 2026-04-14); stellar 26.0.0 (60f7458e7ecffddf2f2d91dc6d0d2db4fab03ecc)
+
+== Live contract state (get_pot) ==
+{"category":"Rent","contributor_count":2,"created_at":1796092566,"creator":"GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3","deadline":0,"id":1,"recipient":"GBJVLGTAOFCSGMNGB2DDJ7ZCXSHDQCLP7D4OHLZAUMHY3H2NT72ZY7J4","released_at":1796092581,"status":1,"target_amount":"3000000000","title":"Nairobi Family Rent — December","token":"CATKECNFQ4CA3WVRVPCLVT2YGDS2DVAGSPRQ4WTD57LLPCBN2XUX5YPC","total_contributed":"3000000000"}
+{"category":"Medical","contributor_count":2,"created_at":1796092586,"creator":"GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3","deadline":0,"id":2,"recipient":"GBJVLGTAOFCSGMNGB2DDJ7ZCXSHDQCLP7D4OHLZAUMHY3H2NT72ZY7J4","released_at":0,"status":2,"target_amount":"2000000000","title":"Emergency Dental Clinic Visit","token":"CATKECNFQ4CA3WVRVPCLVT2YGDS2DVAGSPRQ4WTD57LLPCBN2XUX5YPC","total_contributed":"1250000000"}
+{"category":"School Fees","contributor_count":1,"created_at":1796092616,"creator":"GCZS3K43FR6J5W5ECHMKT5CZDFOKFWXNDHNXMBPEPYDPNPLAHZ4AMDS3","deadline":1798684612,"id":3,"recipient":"GBJVLGTAOFCSGMNGB2DDJ7ZCXSHDQCLP7D4OHLZAUMHY3H2NT72ZY7J4","released_at":0,"status":0,"target_amount":"4000000000","title":"Term 1 School Fees — Kisumu","token":"CATKECNFQ4CA3WVRVPCLVT2YGDS2DVAGSPRQ4WTD57LLPCBN2XUX5YPC","total_contributed":"1500000000"}
+{"category":"Rent","contributor_count":1,"created_at":1796119941,"creator":"GC2XNBANKXIXX6OP473RSCPHWQQN54IWNH4G3USBBF7AYMP6RCTD76PV","deadline":1797329536,"id":4,"recipient":"GBE7VVS2FPSA4QHXQ6X6JI24L2V56CFHI5OGYYK5CESIWIPPMKL55DW7","released_at":0,"status":2,"target_amount":"1000000000","title":"January Rent - Demo","token":"CATKECNFQ4CA3WVRVPCLVT2YGDS2DVAGSPRQ4WTD57LLPCBN2XUX5YPC","total_contributed":"600000000"}
+{"category":"Rent","contributor_count":2,"created_at":1796120161,"creator":"GC7SLMSQEBKOP7PC4IR3LVEIMN37PUKD3KU7EBPHHZ7FOOPDJTZI6MFB","deadline":1797329755,"id":5,"recipient":"GBFR3X5WR2RMBCO4SY3L6UASCQDU24WUQ77BIX6FP4X6GSPR5QYZ4G6U","released_at":1796120226,"status":1,"target_amount":"1000000000","title":"January Rent - Demo","token":"CATKECNFQ4CA3WVRVPCLVT2YGDS2DVAGSPRQ4WTD57LLPCBN2XUX5YPC","total_contributed":"1000000000"}
+{"category":"Medical","contributor_count":1,"created_at":1796120266,"creator":"GC7SLMSQEBKOP7PC4IR3LVEIMN37PUKD3KU7EBPHHZ7FOOPDJTZI6MFB","deadline":1797329863,"id":6,"recipient":"GBFR3X5WR2RMBCO4SY3L6UASCQDU24WUQ77BIX6FP4X6GSPR5QYZ4G6U","released_at":0,"status":2,"target_amount":"500000000","title":"Clinic Visit - Demo","token":"CATKECNFQ4CA3WVRVPCLVT2YGDS2DVAGSPRQ4WTD57LLPCBN2XUX5YPC","total_contributed":"200000000"}
+
+== Test USDC balance held by the pot contract (7 decimals) ==
+"1500000000"
